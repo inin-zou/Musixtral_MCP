@@ -1,0 +1,14 @@
+[project]
+name = "opendaw-mcp-server"
+version = "0.1.0"
+description = "OpenDAW MCP Server - Digital Audio Workstation operations via Model Context Protocol"
+readme = "README.md"
+requires-python = ">=3.13"
+authors = [{ name = "Musixtral Team" }]
+keywords = ["mcp", "daw", "audio", "music", "production", "opendaw"]
+dependencies = [
+    "black>=25.1.0",
+    "mcp",
+    "pydantic>=2.0.0",
+    "pathlib",
+]
